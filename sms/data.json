@@ -1,0 +1,41 @@
+{
+  "notices": [
+    "Semester exam from date: 17 December 2026"
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Debasis Gountia",
+      "initial": "G",
+      "role": "Associate Professor",
+      "contact": "dgountia@outr.ac.in"
+    },
+    {
+      "name": "Ms. Swarna Lata Pati",
+      "initial": "P",
+      "role": "Assistant Professor",
+      "contact": "spati@outr.ac.in"
+    },
+    {
+      "name": "Dr. Subasish Mohapatra",
+      "initial": "M",
+      "role": "Assistant Professor",
+      "contact": "smohapatra@outr.ac.in"
+    }
+  ],
+  "advisors": [
+    {
+      "name": "Mrs. Susmita Pal",
+      "initial": "S",
+      "role": "Branch Advisor",
+      "info": "MCA Department",
+      "contact": "Phone: 8249243542"
+    },
+    {
+      "name": "Mrs. Rojalin Mallick",
+      "initial": "R",
+      "role": "Branch Advisor",
+      "info": "MCA Department",
+      "contact": "Phone: 7978922569"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MCA Department - OUTR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header: logo + headings + far-right login buttons -->
+  <header>
+    <div class="header-left">
+      <img src="outr-logo.png" alt="OUTR Logo" class="logo">
+      <div>
+        <h1>Odisha University of Technology and Research, Bhubaneswar</h1>
+        <h2>Department of MCA</h2>
+      </div>
+    </div>
+    <div class="header-right" id="login-area">
+      <button type="button" class="login-btn" onclick="openLogin('user')">User Login</button>
+      <button type="button" class="login-btn" onclick="openLogin('admin')">Admin Login</button>
+    </div>
+  </header>
+
+  <!-- Popup Login Box -->
+  <div id="login-box" class="popup" style="display: none;">
+    <form id="user-form" onsubmit="checkUser(event)">
+      <h3>User Login</h3>
+      <input type="text" id="userid" placeholder="User ID (student)" required>
+      <input type="password" id="userpass" placeholder="Password (1234)" required>
+      <button type="submit">Login</button>
+      <button type="button" class="close-btn" onclick="closeLogin()">Close</button>
+    </form>
+
+    <form id="admin-form" onsubmit="checkAdmin(event)" style="display: none;">
+      <h3>Admin Login</h3>
+      <input type="text" id="adminid" placeholder="Admin ID (admin)" required>
+      <input type="password" id="adminpass" placeholder="Password (admin123)" required>
+      <button type="submit">Login</button>
+      <button type="button" class="close-btn" onclick="closeLogin()">Close</button>
+    </form>
+  </div>
+
+  <!-- Navigation buttons -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#faculty">Faculty</a>
+    <a href="#advisors">Branch Advisors</a>
+    <a href="#enquiry">Enquiry</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Moving notices -->
+  <div class="notice-bar">
+    <b>Latest Notices</b>
+    <div class="notice-box"><span id="notices"></span></div>
+  </div>
+
+  <!-- Static Welcome Banner -->
+  <div class="banner">
+    <h2>Welcome to MCA Department</h2>
+    <p>Odisha University of Technology and Research, Bhubaneswar</p>
+  </div>
+
+  <!-- Section 1: About -->
+  <section id="about">
+    <h2 class="heading">About the Course</h2>
+    <p class="about-text">MCA (Master of Computer Applications) is a postgraduate course
+       that teaches programming, databases, networking, web development and
+       software engineering to prepare students for careers in IT.</p>
+    <div class="box-row">
+      <div class="info-box"><b>2 Years</b>Duration</div>
+      <div class="info-box"><b>4</b>Semesters</div>
+      <div class="info-box"><b>UGC</b>Recognised</div>
+    </div>
+  </section>
+
+  <!-- Section 2: Faculty -->
+  <section id="faculty">
+    <h2 class="heading">Our Faculty</h2>
+    <div id="faculty-list" class="box-row"></div>
+  </section>
+
+  <!-- Section 3: Branch Advisors -->
+  <section id="advisors">
+    <h2 class="heading">Branch Advisors</h2>
+    <div id="advisor-list" class="box-row"></div>
+  </section>
+
+  <!-- Section 4: Enquiry -->
+  <section id="enquiry">
+    <h2 class="heading">Enquiry</h2>
+    <form onsubmit="sendEnquiry(event)">
+      <input type="text" id="name" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea rows="4" placeholder="Your enquiry" required></textarea>
+      <button type="submit">Send Enquiry</button>
+    </form>
+  </section>
+
+  <!-- Section 5: Contact -->
+  <section id="contact">
+    <h2 class="heading">Contact Details</h2>
+    <div class="box-row">
+      <div class="card">
+        <h3>Address</h3>
+        <p>Department of MCA, OUTR<br>Techno Campus, Ghatikia<br>Bhubaneswar - 751029, Odisha</p>
+      </div>
+      <div class="card">
+        <h3>Website</h3>
+        <p><a href="https://outr.ac.in" target="_blank">outr.ac.in</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>&copy; OUTR - Department of MCA</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

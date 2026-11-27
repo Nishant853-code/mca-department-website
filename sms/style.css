@@ -1,0 +1,299 @@
+html {
+        scroll-behavior: smooth;
+}
+
+body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: dimgray;
+}
+
+h1,
+h2,
+h3 {
+        margin: 0;
+}
+
+header,
+footer {
+        background: navy;
+        color: white;
+}
+
+header {
+        display: flex;
+        align-items: center;
+        padding: 15px 30px;
+        gap: 20px;
+}
+
+.header-left {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+}
+
+.header-right {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+}
+
+header h1 {
+        font-size: 22px;
+}
+
+header h2 {
+        font-size: 17px;
+        color: orange;
+        margin-top: 5px;
+}
+
+.logo {
+        width: 75px;
+        height: 75px;
+        border-radius: 50%;
+        background: white;
+}
+
+.login-btn {
+        width: auto;
+        margin: 0;
+        padding: 8px 16px;
+        background: orange;
+        color: white;
+        font-weight: bold;
+        border-radius: 20px;
+        white-space: nowrap;
+}
+
+.login-btn:hover {
+        background: darkorange;
+}
+
+.popup {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.6);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 20;
+}
+
+.close-btn {
+        background: gray;
+}
+
+nav {
+        background: white;
+        text-align: center;
+        padding: 10px;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        box-shadow: 0 2px 6px gray;
+}
+
+nav a {
+        display: inline-block;
+        margin: 4px;
+        padding: 8px 18px;
+        color: navy;
+        text-decoration: none;
+        border-radius: 20px;
+        font-weight: bold;
+}
+
+nav a:hover,
+button:hover {
+        background: orange;
+        color: white;
+}
+
+.notice-bar {
+        display: flex;
+        align-items: center;
+        background: darkblue;
+        color: white;
+}
+
+.notice-bar b {
+        background: orange;
+        padding: 12px 20px;
+        white-space: nowrap;
+}
+
+.notice-box {
+        overflow: hidden;
+        flex: 1;
+}
+
+#notices {
+        display: inline-block;
+        white-space: nowrap;
+        padding-left: 100%;
+        animation: move 25s linear infinite;
+}
+
+#notices:hover {
+        animation-play-state: paused;
+}
+
+@keyframes move {
+        to {
+                transform: translateX(-100%);
+        }
+}
+
+.banner {
+        height: 240px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        background: linear-gradient(to bottom right, darkblue, black);
+}
+
+.banner h2 {
+        font-size: 36px;
+}
+
+.banner p {
+        font-size: 18px;
+        margin-top: 10px;
+}
+
+section {
+        padding: 50px 20px;
+        text-align: center;
+        scroll-margin-top: 70px;
+}
+
+section:nth-of-type(even) {
+        background: aliceblue;
+}
+
+.heading {
+        color: navy;
+        font-size: 30px;
+        margin-bottom: 30px;
+}
+
+.heading::after {
+        content: "";
+        display: block;
+        width: 60px;
+        height: 4px;
+        background: orange;
+        margin: 10px auto 0;
+}
+
+.about-text {
+        max-width: 700px;
+        margin: 0 auto 30px;
+        line-height: 1.7;
+}
+
+.box-row {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        flex-wrap: wrap;
+}
+
+.card,
+form {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px gray;
+}
+
+.card {
+        width: 230px;
+        border-top: 4px solid orange;
+        transition: transform 0.3s;
+}
+
+.card:hover {
+        transform: translateY(-8px);
+}
+
+.card h3,
+form h3,
+.email {
+        color: navy;
+}
+
+.circle {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background: navy;
+        color: white;
+        font-size: 28px;
+        margin: 0 auto 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
+
+.post {
+        color: darkorange;
+        font-weight: bold;
+}
+
+.info-box {
+        background: navy;
+        color: white;
+        width: 140px;
+        padding: 20px;
+        border-radius: 10px;
+}
+
+.info-box b {
+        display: block;
+        font-size: 26px;
+        color: orange;
+        margin-bottom: 5px;
+}
+
+form {
+        width: 320px;
+        max-width: 100%;
+        margin: 0 auto;
+}
+
+form h3 {
+        margin-bottom: 15px;
+        text-align: center;
+}
+
+input,
+textarea,
+button {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+        padding: 10px;
+        box-sizing: border-box;
+        border: 1px solid lightgray;
+        border-radius: 5px;
+        font-family: Arial;
+}
+
+button {
+        background: navy;
+        color: white;
+        border: none;
+        cursor: pointer;
+}
+
+footer {
+        text-align: center;
+        padding: 15px;
+}                                                                                             
